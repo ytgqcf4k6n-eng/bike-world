@@ -236,3 +236,6 @@ body {
         font-size: 1.1rem;
     }
 }
+footer, .footer, p:last-child {
+   color: white !important;
+}
